@@ -4,6 +4,10 @@
 
 A single-page React application where authenticated users explore countries, search and filter them, view rich details, and build a personal travel bucket list.
 
+🌐 Deployed Application
+
+https://wanderlog-siddharth.vercel.app
+
 ## 🚀 How to Run Locally
 
 ```bash
